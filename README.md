@@ -1,4 +1,4 @@
-# 🌐 Graph-RAG Memory & Concept Explorer
+#  Graph-RAG Memory & Concept Explorer
 
 Ever wondered how modern AI systems connect complex facts without losing the big picture? 
 
@@ -6,7 +6,7 @@ This is an interactive, premium web application that visually demonstrates **Gra
 
 ---
 
-## 💡 The Core Idea: Why Graph-RAG?
+##  The Core Idea: Why Graph-RAG?
 
 Imagine you are a detective trying to solve a case, and you ask: **"How does Suspect A connect to Suspect B?"**
 
@@ -17,7 +17,7 @@ By organizing knowledge into a graph (entities connected by relationships), we f
 
 ---
 
-## 🎨 Visualizing the AI Concept World
+##  Visualizing the AI Concept World
 When you open the application, you'll see a living, interactive force-directed canvas. Nodes are styled by type:
 *   🟢 **Green Nodes**: Academic papers and source documents.
 *   🔵 **Blue Nodes**: Technical entities (models like `GPT-3`, `Claude`, mechanisms like `Self-Attention`, and key authors).
