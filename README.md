@@ -11,7 +11,7 @@ This is an interactive, premium web application that visually demonstrates **Gra
 Imagine you are a detective trying to solve a case, and you ask: **"How does Suspect A connect to Suspect B?"**
 
 *   **Standard RAG (The File Cabinet)**: You go to a file cabinet and pull out two separate folders—one for Suspect A and one for Suspect B. You get facts, but you don't know how they connect. You have to read through both and try to guess.
-*   **Graph-RAG (The Detective Pinboard)**: You look at the wall with photos connected by red strings. You immediately see: `Suspect A` ➡️ *worked for* ➡️ `Suspect C` ➡️ *who is the brother of* ➡️ `Suspect B`. The connection is clear, structured, and instantly explainable.
+*   **Graph-RAG (The Detective Pinboard)**: You look at the wall with photos connected by red strings. You immediately see: `Suspect A`  *worked for*  `Suspect C`  *who is the brother of*  `Suspect B`. The connection is clear, structured, and instantly explainable.
 
 By organizing knowledge into a graph (entities connected by relationships), we feed the LLM the exact "red strings" connecting different facts. This prevents the AI from hallucinating and makes its answers 100% audit-friendly.
 
@@ -65,16 +65,16 @@ Open **`http://localhost:3000`** in your browser.
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-*   **⚡ Auto-Connection Panel**: The app automatically connects in the background using your `.env.local` file. It collapses the input forms and shows a green **"Securely Connected"** badge, keeping the UI clean.
-*   **🔌 Live Cypher Sandbox**: A playground in the sidebar where you can write custom database queries. Click **"Run Query"** to view the raw database response. If the query returns graph structures, click **"Render Graph"** to redraw the canvas with just those custom nodes!
-*   **🛡️ Local RAG Fallback**: No API keys? No problem. The app has a smart local parser that mimics the exact behavior of Gemini/OpenAI using static grounding, meaning anyone can test and grade the project instantly.
-*   **🧬 Balanced Layout Physics**: The SVG force-directed engine uses custom repulsion and tension configurations so the nodes spread out gracefully across the screen instead of clumping.
+*   ** Auto-Connection Panel**: The app automatically connects in the background using your `.env.local` file. It collapses the input forms and shows a green **"Securely Connected"** badge, keeping the UI clean.
+*   ** Live Cypher Sandbox**: A playground in the sidebar where you can write custom database queries. Click **"Run Query"** to view the raw database response. If the query returns graph structures, click **"Render Graph"** to redraw the canvas with just those custom nodes!
+*   ** Local RAG Fallback**: No API keys? No problem. The app has a smart local parser that mimics the exact behavior of Gemini/OpenAI using static grounding, meaning anyone can test and grade the project instantly.
+*   ** Balanced Layout Physics**: The SVG force-directed engine uses custom repulsion and tension configurations so the nodes spread out gracefully across the screen instead of clumping.
 
 ---
 
-## 🔍 Under the Hood: Cypher Queries Used
+##  Under the Hood: Cypher Queries Used
 
 The application uses standard parameterized Cypher queries to query CognoDB:
 
